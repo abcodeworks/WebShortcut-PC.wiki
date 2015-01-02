@@ -1,6 +1,5 @@
-It would be possible to create installers (e.g. a Windows setup.exe
-or a Linux package).  While this would make the application much easier to use,
-I do not have time to do this.
+I am in the process of making native installers for the Java application (i.e. a Windows setup.exe
+or a Linux package), but am not sure when they will be ready.
 
 In the meantime, I have included some instructions below for manually installing the jar file.
 Unfortunately, I am not sure how to do this on many operating systems.
