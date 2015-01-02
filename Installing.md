@@ -21,7 +21,7 @@ After performing the install, you will be able to double click on .desktop and
 .webloc files to launch them.  Note that when you double click a file, a
 Command Prompt window will briefly appear.  I chose to leave this as-is.
 
-1) Copy LaunchWebShortcut.jar to a location of your choice.  I put it in "C:\Utilities".
+1) Copy WebShortcutLaunch.jar to a location of your choice.  I put it in "C:\Utilities".
 
 2) Open a Command Prompt as an administrator.
 
@@ -33,8 +33,8 @@ Command Prompt window will briefly appear.  I chose to leave this as-is.
 
 4) Create the file type command associations:
 
-    ftype desktop=java -jar C:\Utilities\LaunchWebShortcut.jar "%1"
-    ftype webloc=java -jar C:\Utilities\LaunchWebShortcut.jar "%1"
+    ftype desktop=java -jar C:\Utilities\WebShortcutLaunch.jar "%1"
+    ftype webloc=java -jar C:\Utilities\WebShortcutLaunch.jar "%1"
 
 # Linux
 There are so many Linux distributions and file managers that I will not
@@ -54,7 +54,7 @@ associated with the file, which creates additional complexity.
 
 1) Copy the jar file to a location of your choice.  I put it in "/usr/local/bin":
 
-    sudo cp LaunchWebShortcut.jar /usr/local/bin
+    sudo cp WebShortcutLaunch.jar /usr/local/bin
 
 2) Create a folder to place the launcher script (note it may already exist):
 
@@ -64,7 +64,7 @@ associated with the file, which creates additional complexity.
    with the following contents:
 
     #!/bin/bash
-    java -jar /usr/local/bin/LaunchWebShortcut.jar "$*"
+    java -jar /usr/local/bin/WebShortcutLaunch.jar "$*"
 
 4) Make the script executable:
 
