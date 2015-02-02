@@ -4,10 +4,10 @@ Note that the installers are still considered alpha quality.  Use them at your o
 To install on Windows, you can use the [latest Windows installer](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutTools_0.1.1-1.msi).
 
 This installer has been tested with the following operating systems:
-Windows 8.1
+- Windows 8.1
 
 And with the following Java versions:
-Java 7
+- Java 7
 
 # Linux
 To install on Linux, you can use the [latest Debian package](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutTools_0.1.1-1.deb).
@@ -16,14 +16,14 @@ This package targets the Gnome desktop environment.  I am not sure yet if it wil
 work in KDE environments...
 
 This package has been tested with the following operating systems:
-Ubuntu 12.04
-Ubuntu 14.04
+- Ubuntu 12.04
+- Ubuntu 14.04
 
 And with the following Java versions:
-OpenJDK 7
+- OpenJDK 7
 
 # Apple/Mac/OSX
-There is no installer for Apple PC, nor are there instructions.
+There is no installer for Apple PCs, nor are there instructions...
 
 # Solaris
-Solaris is not currently supported.
+Solaris is not currently supported...
