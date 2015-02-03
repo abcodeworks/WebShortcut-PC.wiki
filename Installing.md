@@ -7,7 +7,8 @@ This installer has been tested with the following operating systems:
 - Windows 8.1
 
 And with the following Java versions:
-- Java 7
+- Oracle Java 7
+- Oracle Java 8
 
 # Linux
 To install on Linux, you can use the [latest Debian package](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutTools_0.1.1-1.deb).
