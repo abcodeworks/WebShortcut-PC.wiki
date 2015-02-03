@@ -1,3 +1,53 @@
-The main webpage for the application is: <http://beckus.github.io/WebShortcutUtil/>
 
-[[Installation instructions|Installing]] are maintained in this wiki to make them easy to update.
+# Web Shortcut Tools
+
+This application allow you to launch web/internet shortcuts created in Windows, Linux, and Apple.  Specifically, these are files with the following extensions: .url, .website, .desktop, .webloc.  This application is part of the [Web Shortcut Utility Suite](http://beckus.github.io/WebShortcutUtil/).
+
+This application requires that Java Runtime Environment 1.6 or later is installed.
+
+Note that the installers are still considered alpha quality.  Please [let me know](http://abeckus.com/contact.html) of any issues you have (or if you are able to use them successfully).
+
+# Windows
+To install on Windows, you can use the latest Windows installer:
+- [WebShortcutTools_0.1.1-1.msi](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutTools_0.1.1-1.msi)
+
+This installer has been tested with the following operating systems:
+- Windows 8.1
+
+And with the following Java versions:
+- Oracle Java 7
+- Oracle Java 8
+
+# Linux
+To install on Linux, you can use the latest Debian package:
+- [WebShortcutTools_0.1.1-1.deb](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutTools_0.1.1-1.deb)
+
+This package targets the Gnome desktop environment.  I am not sure yet if it will also
+work in KDE environments...
+
+This package has been tested with the following operating systems:
+- Ubuntu 12.04
+- Ubuntu 14.04
+
+And with the following Java versions:
+- OpenJDK 7
+
+# Apple/Mac/OSX
+There is no installer for Apple PCs.  However, you can use the JAR file directly (see below)
+
+# JAR File
+The installers essentially just install a JAR file which performs the launching.  Note that the JAR file uses system-specific commands to start a web browser, and therefore will not work on all operating systems.  It should work on the following operating systems (although it has not been exhaustively tested):
+- Windows XP and later
+- Linux environments which have the "xdg-open" command.
+- Mac OSX (I am not sure the exact versions which are supported).
+- Solaris is NOT supported.
+
+The JAR file is run using the following syntax:
+- java -jar WebShortcutLaunch.jar "filename"
+
+The latest JAR file can be found here:
+- [WebShortcutLaunch.jar](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutLaunch.jar)
+
+### Known issues
+- The launcher does not appear to work on Windows with files with unicode characters (it gives
+  a "file not found" error).
