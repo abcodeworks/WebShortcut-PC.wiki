@@ -3,7 +3,7 @@
 
 This application allow you to launch web/internet shortcuts created in Windows, Linux, and Apple.  Specifically, these are files with the following extensions: .url, .website, .desktop, .webloc.  This application is part of the [Web Shortcut Utility Suite](http://beckus.github.io/WebShortcutUtil/).
 
-This application requires that Java Runtime Environment 1.6 or later is installed.
+This application requires that Java Runtime Environment 1.6 or later be installed as well.
 
 Note that the installers are still considered alpha quality.  Please [let me know](http://abeckus.com/contact.html) of any issues you have (or if you are able to use them successfully).
 
@@ -22,10 +22,11 @@ And with the following Java versions:
 To install on Linux, you can use the latest Debian package:
 - [WebShortcutTools_0.1.1-1.deb](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutTools_0.1.1-1.deb)
 
-This package targets the Gnome desktop environment.  I am not sure yet if it will also
-work in KDE environments...
+The package targets the Gnome desktop environment.
+It appears to mostly work in a KDE environment as well.
 
-This package has been tested with the following operating systems:
+This package has been tested with the following operating systems (more extensive testing in
+non-Ubuntu distributions is required - I am sure there are many environments in which it will not work):
 - Ubuntu 12.04
 - Ubuntu 14.04
 - KUbuntu 14.04 (see known issues)
