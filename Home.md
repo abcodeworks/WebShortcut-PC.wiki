@@ -28,6 +28,7 @@ work in KDE environments...
 This package has been tested with the following operating systems:
 - Ubuntu 12.04
 - Ubuntu 14.04
+- KUbuntu 14.04 (see known issues)
 
 And with the following Java versions:
 - OpenJDK 7
@@ -48,6 +49,11 @@ The JAR file is run using the following syntax:
 The latest JAR file can be found here:
 - [WebShortcutLaunch.jar](https://github.com/abcodeworks/WebShortcut-PC/releases/download/v0.1.1/WebShortcutLaunch.jar)
 
-### Known issues
+# Known issues
 - The launcher does not appear to work on Windows with files with unicode characters (it gives
   a "file not found" error).
+- The following issues have been seen on KUbuntu.  I am not sure if these apply to all KDE environments?
+  - Requires restart before file associations take complete effect.
+  - The "Web Shortcut Tools" icon does not appear on .url, .website, and .webloc file icons.
+  - A "Web Shortcut Launcher" window appears in the task bar, and stays for a long time after the web
+    browser opens (eventually, it disappears).  It does not appear to cause any issues, though.
