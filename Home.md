@@ -55,6 +55,6 @@ The latest JAR file can be found here:
   a "file not found" error).
 - The following issues have been seen on KUbuntu.  I am not sure if these apply to all KDE environments?
   - Requires restart before file associations take complete effect.
-  - The "Web Shortcut Tools" icon does not appear on .url, .website, and .webloc file icons.
+  - The "Web Shortcut Tools" icon does not appear on .url, .website, and .webloc files.
   - A "Web Shortcut Launcher" window appears in the task bar, and stays for a long time after the web
     browser opens (eventually, it disappears).  It does not appear to cause any issues, though.
