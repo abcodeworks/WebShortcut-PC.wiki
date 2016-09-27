@@ -26,7 +26,7 @@ The package targets the Gnome desktop environment.
 It appears to mostly work in a KDE environment as well.
 
 This package has been tested with the following operating systems (more extensive testing in
-non-Ubuntu distributions is required - I am sure there are many environments in which it will not work):
+non-Ubuntu distributions is required - I would not be surprised if there are environments in which it will not work):
 - Ubuntu 12.04
 - Ubuntu 14.04
 - KUbuntu 14.04 (see known issues)
