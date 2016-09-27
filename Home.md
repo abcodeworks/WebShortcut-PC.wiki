@@ -3,7 +3,7 @@
 
 This application allow you to launch web/internet shortcuts created in Windows, Linux, and Apple.  Specifically, these are files with the following extensions: .url, .website, .desktop, .webloc.  This application is part of the [Web Shortcut Utility Suite](http://beckus.github.io/WebShortcutUtil/).
 
-This application requires that Java Runtime Environment 1.6 or later be installed as well.
+This application requires that Java Runtime Environment 1.6 or later be installed (I realize that this may be an inconvenience).
 
 Note that the installers are still considered alpha quality.  Please [let me know](http://abeckus.com/contact.html) of any issues you have (or if you are able to use them successfully).
 
